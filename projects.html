@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CD & Designer — Projects</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a href="about.html#contact"><button class="nav-cta">Contact</button></a>
+  </nav>
+</header>
+
+<main>
+  <section class="section" style="padding-top: 48px;">
+    <div class="container">
+
+      <div class="section-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2 class="section-title">Selected <span style="color:var(--color-accent)">Works</span></h2>
+        <p class="section-desc">
+          [Escribe aqui una breve introduccion sobre el tipo de proyectos que
+          coleccionas en este portafolio: enfoque, industrias o disciplinas.]
+        </p>
+      </div>
+
+      <!-- Filtros: data-filter debe coincidir con data-category de cada tarjeta -->
+      <div class="filters">
+        <button class="filter-pill active" data-filter="all">All</button>
+        <button class="filter-pill" data-filter="design">Design</button>
+        <button class="filter-pill" data-filter="strategy">Strategy</button>
+        <button class="filter-pill" data-filter="development">Development</button>
+      </div>
+
+      <!-- ============ PROJECT GRID ============ -->
+      <!-- EDITABLE: sustituye imagen, categoria, titulo y año de cada proyecto -->
+      <div class="project-grid">
+
+        <div class="project-card" data-category="design">
+          <div class="project-media">
+            <img src="https://placehold.co/600x420/dfe5fa/2b4bf2?text=Proyecto+01" alt="Proyecto 1" />
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Visual Identity</span>
+            <div class="project-title-row">
+              <h3>[Nombre del Proyecto]</h3>
+              <span class="project-year">2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card span-2" data-category="strategy">
+          <div class="project-media">
+            <img src="https://placehold.co/900x500/dfe5fa/2b4bf2?text=Proyecto+02" alt="Proyecto 2" />
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Growth Strategy</span>
+            <div class="project-title-row">
+              <h3>[Nombre del Proyecto]</h3>
+              <span class="project-year">2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="development">
+          <div class="project-media">
+            <img src="https://placehold.co/600x420/dfe5fa/2b4bf2?text=Proyecto+03" alt="Proyecto 3" />
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Web Development</span>
+            <div class="project-title-row">
+              <h3>[Nombre del Proyecto]</h3>
+              <span class="project-year">2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="design">
+          <div class="project-media">
+            <img src="https://placehold.co/600x420/dfe5fa/2b4bf2?text=Proyecto+04" alt="Proyecto 4" />
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Brand Identity</span>
+            <div class="project-title-row">
+              <h3>[Nombre del Proyecto]</h3>
+              <span class="project-year">2022</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="strategy">
+          <div class="project-media">
+            <img src="https://placehold.co/600x420/dfe5fa/2b4bf2?text=Proyecto+05" alt="Proyecto 5" />
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Product Strategy</span>
+            <div class="project-title-row">
+              <h3>[Nombre del Proyecto]</h3>
+              <span class="project-year">2022</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>&copy; <span data-current-year></span> [Tu Nombre]. Todos los derechos reservados.</span>
+    <div class="footer-links">
+      <a href="mailto:tu@email.com">Email</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
